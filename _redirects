@@ -1,0 +1,2 @@
+# Intentionally empty. Cloudflare Pages resolves directory routes natively.
+# Add a rule here only for a genuine cross-domain or legacy-path redirect.
